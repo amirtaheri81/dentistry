@@ -1,6 +1,5 @@
 
 
-{% comment %} <div class="dashboard"> {% endcomment %}
     <div class="dashboard__profile card profile-card">
         <div class="card-body profile-card__body">
             <div class="fa fa-user"></div>
@@ -19,7 +18,7 @@
                 {{dentist.specialty}} 
                 <br>
                 <div class="address-card__row-title">تاریخ ثبت نام</div>
-                {{dentist.register_date}}
+                {{dentist.get_shamsi_date_visit}}
 
             <div class="address-card__row">
                 <div class="address-card__row-title">شماره تلفن</div>
@@ -31,7 +30,6 @@
         </div>
     </div>
 
-{% comment %} </div> {% endcomment %}
 
 
 

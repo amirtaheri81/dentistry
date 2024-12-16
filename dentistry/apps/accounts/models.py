@@ -69,6 +69,9 @@ class CustomUser(AbstractBaseUser, PermissionsMixin):
     def is_staff(self): # تعیین میکند که اگر کاربری این مقدارش ترو باشد بتواند به پنل دسترسی داشته باشد
         return self.is_admin
     
+    def get_shamsi_date_visit(self):
+        return f"{datetime2jalali(self.register_date).strftime('%H:%M:%S _ %y/%m/%d')}"
+    
     class Meta:
         verbose_name = 'کاربر'
         verbose_name_plural = 'کاربران'
