@@ -1,6 +1,11 @@
 from django.contrib import admin
-from .models import Disease
+from .models import Disease, SubcategoryOfDisease
 # Register your models here.
+
+class SubcategoryOfDiseaseAdmin(admin.TabularInline):
+    model = SubcategoryOfDisease
+    extra = 1
+
 
 @admin.register(Disease)
 class DiseaseAdmin(admin.ModelAdmin):
@@ -9,6 +14,7 @@ class DiseaseAdmin(admin.ModelAdmin):
     search_fields = ('title',)
     ordering = ('publication_date',)
     list_editable = ['is_priority', 'is_active']
+    inlines = [SubcategoryOfDiseaseAdmin]
     
     class Media:
         css = {
@@ -19,3 +25,4 @@ class DiseaseAdmin(admin.ModelAdmin):
             'https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js',
             'js/admin_script.js',
         )
+

@@ -9552,3 +9552,15 @@ screen and (-ms-high-contrast:active) {
 	margin-bottom: 27px;
 	border-radius: 3px;
 }
+
+
+.subcategories-list {  
+    list-style-type: none; /* حذف نقطه‌های لیست */  
+    padding: 0; /* حذف پدینگ پیش‌فرض */  
+}  
+
+.post__item {  
+    margin-bottom: 20px; /* فاصله بین آیتم‌ها */  
+    border-bottom: 1px solid #ccc; /* خط جداکننده */  
+    padding-bottom: 10px; /* پدینگ زیر هر آیتم */  
+}
