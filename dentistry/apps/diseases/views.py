@@ -5,6 +5,7 @@ from apps.accounts.models import Patient
 from django.core.paginator import Paginator, EmptyPage, PageNotAnInteger
 from django.http import HttpResponse, JsonResponse
 
+
 # Create your views here.
 
 class BlogView(View):
@@ -70,4 +71,6 @@ class ResultDescriptionView(View):  # بررسی نام کلاس
         print(selected_values)
         return JsonResponse({'selected_values': selected_values})  # بازگشت به صورت JSON 
     
-    
+
+def warning_message_for_disease(request):
+    pass
